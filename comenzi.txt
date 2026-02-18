@@ -1,0 +1,162 @@
+2
+cloth_1 2
+disc_3 4
+2024-01-15
+10
+comanda_1
+3
+cloth_5 2
+disc_6 3
+disc_3 2
+2024-02-10
+20
+comanda_2
+2
+cloth_1 3
+disc_3 2
+2024-03-05
+8
+comanda_3
+3
+disc_6 2
+cloth_5 1
+disc_3 3
+2024-03-20
+15
+comanda_4
+3
+disc_4 2
+cloth_1 2
+disc_6 3
+2024-04-01
+12
+comanda_5
+2
+cloth_5 2
+disc_2 5
+2024-04-15
+18
+comanda_6
+3
+cloth_1 1
+disc_3 4
+disc_6 1
+2024-05-01
+7
+comanda_7
+3
+disc_4 3
+cloth_5 2
+disc_2 2
+2024-06-01
+10
+comanda_8
+2
+cloth_1 2
+disc_3 3
+2024-06-15
+14
+comanda_9
+3
+disc_6 3
+cloth_5 1
+disc_4 2
+2024-07-01
+22
+comanda_10
+2
+cloth_1 2
+vintage_2 3
+2024-01-15
+10
+comanda_11
+3
+disc_3 4
+vintage_4 1
+cloth_5 5
+2024-02-10
+20
+comanda_12
+1
+cloth_1 3
+2024-03-05
+8
+comanda_13
+4
+disc_6 2
+vintage_2 1
+cloth_5 4
+disc_3 3
+2024-03-20
+15
+comanda_14
+3
+vintage_4 2
+cloth_1 1
+disc_6 3
+2024-04-01
+12
+comanda_15
+2
+cloth_5 6
+vintage_2 2
+2024-04-15
+18
+comanda_16
+1
+disc_3 5
+2024-05-01
+7
+comanda_17
+3
+vintage_4 3
+cloth_1 2
+INVALID_1 5
+2024-06-01
+10
+comanda_18
+5
+disc_6 4
+cloth_5 3
+vintage_2 2
+cloth_1 1
+disc_3 1
+2024-06-15
+25
+comanda_19
+2
+cloth_1 2
+vintage_4 4
+2024-07-01
+14
+comanda_20
+4
+disc_3 7
+vintage_2 2
+cloth_5 5
+disc_6 3
+2024-07-15
+22
+comanda_21
+1
+INVALID_2 10
+2024-08-01
+30
+comanda_22
+3
+vintage_4 1
+cloth_5 3
+disc_3 2
+2024-08-10
+12
+comanda_23
+1
+vintage_2 3
+2024-11-13
+5
+comanda_24
+1
+vintage_2 5
+2024-12-02
+10
+comanda_25
